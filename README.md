@@ -103,6 +103,8 @@ flowchart LR
       <h3>Developer humor</h3>
       <img width="100%" src="https://readme-jokes.vercel.app/api?theme=tokyonight&amp;hideBorder=true" alt="Random programming joke (external widget)" />
       <sub>A little humor between debugging sessions.</sub>
+      <h4>★ My favourite developer joke</h4>
+      <blockquote>When I wrote this code, only God and I understood what I was doing. Now, only God knows.</blockquote>
     </td>
   </tr>
 </table>
