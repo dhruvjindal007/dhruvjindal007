@@ -83,56 +83,19 @@ flowchart LR
 ## ◈ GitHub in Motion
 
 <div align="center">
-  <a href="https://github.com/dhruvjindal007"><img height="165" src="https://github-readme-stats.vercel.app/api?username=dhruvjindal007&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=7DD3FC&amp;text_color=CBD5E1&amp;icon_color=38BDF8&amp;show_icons=true&amp;hide_rank=true" alt="Public GitHub statistics" /></a>
-  <a href="https://github.com/dhruvjindal007?tab=repositories"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvjindal007&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=7DD3FC&amp;text_color=CBD5E1&amp;icon_color=38BDF8&amp;layout=compact&amp;langs_count=8" alt="Repository language distribution" /></a>
-  <br/>
   <img width="600" src="https://streak-stats.demolab.com/?user=dhruvjindal007&amp;theme=transparent&amp;hide_border=true&amp;background=0B1220&amp;ring=38BDF8&amp;fire=FBBF24&amp;currStreakLabel=7DD3FC&amp;sideLabels=CBD5E1&amp;currStreakNum=F1F5F9&amp;sideNums=F1F5F9&amp;dates=94A3B8" alt="Contribution streak statistics" />
-  <br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dhruvjindal007&amp;bg_color=0B1220&amp;color=CBD5E1&amp;line=38BDF8&amp;point=FBBF24&amp;area=true&amp;area_color=164E63&amp;hide_border=true&amp;custom_title=The%20Art%20of%20Showing%20Up" alt="GitHub contribution activity over time" />
   <p><sub>One commit at a time. Not a competition — just a record of the journey.</sub></p>
 </div>
-
-<details>
-  <summary>What do these numbers actually mean?</summary>
-  <p>These cards use GitHub activity and repository metadata. Language percentages describe repository composition, not skill proficiency. External services may cache results or be temporarily unavailable.</p>
-</details>
 
 ---
 
 ## ✦ The Curiosity Corner
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Random fun fact</h3>
-      <p>There are 10 types of people in the world: those who understand binary and those who don't.</p>
-      <p>Okay, that's a joke. Here's a real fact: a 640 × 480 image has <strong>307,200 pixels</strong>. A ray tracer using one primary ray per pixel traces that many camera rays before counting any reflections, refractions or shadows.</p>
-      <sub>Computer graphics makes math visible.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Developer humor</h3>
-      <img width="100%" src="https://readme-jokes.vercel.app/api?theme=tokyonight&amp;hideBorder=true" alt="Random programming joke (external widget)" />
-      <sub>A little humor between debugging sessions.</sub>
-    </td>
-  </tr>
-</table>
-
-### 🧩 A tiny challenge for the curious
-
-Without running the code, what does this print?
-
-```python
-x = [1, 2, 3]
-y = x
-y.append(4)
-print(x)
-```
-
-<details>
-  <summary><strong>Reveal the answer →</strong></summary>
-  <p><code>[1, 2, 3, 4]</code></p>
-  <p>Both names refer to the same mutable list. Assigning <code>y = x</code> doesn't create a copy. The tiny details make all the difference.</p>
-</details>
+<div align="center">
+  <h3>Developer humor</h3>
+  <img width="600" src="https://readme-jokes.vercel.app/api?theme=tokyonight&amp;hideBorder=true" alt="Random programming joke (external widget)" />
+  <p><sub>A little humor between debugging sessions.</sub></p>
+</div>
 
 <details>
   <summary>👀 You found the hidden file.</summary>
