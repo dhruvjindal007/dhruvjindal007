@@ -91,11 +91,21 @@ flowchart LR
 
 ## ✦ The Curiosity Corner
 
-<div align="center">
-  <h3>Developer humor</h3>
-  <img width="600" src="https://readme-jokes.vercel.app/api?theme=tokyonight&amp;hideBorder=true" alt="Random programming joke (external widget)" />
-  <p><sub>A little humor between debugging sessions.</sub></p>
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Random fun fact</h3>
+      <p>There are 10 types of people in the world: those who understand binary and those who don't.</p>
+      <p>Okay, that's a joke. Here's a real fact: a 640 × 480 image has <strong>307,200 pixels</strong>. A ray tracer using one primary ray per pixel traces that many camera rays before counting any reflections, refractions or shadows.</p>
+      <sub>Computer graphics makes math visible.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Developer humor</h3>
+      <img width="100%" src="https://readme-jokes.vercel.app/api?theme=tokyonight&amp;hideBorder=true" alt="Random programming joke (external widget)" />
+      <sub>A little humor between debugging sessions.</sub>
+    </td>
+  </tr>
+</table>
 
 <details>
   <summary>👀 You found the hidden file.</summary>
